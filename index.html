@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — Expensly</title>
-  <meta name="description" content="Expensly's Privacy Policy. Your financial data stays on your device — we never read, sell, or share your personal information." />
+  <title>Privacy Policy — Kake</title>
+  <meta name="description" content="Kake's Privacy Policy. Your financial data stays on your device — we never read, sell, or share your personal information." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -143,6 +143,38 @@
     .last-updated {
       font-size: 13px;
       color: var(--text-muted);
+    }
+
+    /* ── App Identity Banner ── */
+    .identity-banner {
+      background: linear-gradient(135deg, rgba(99,179,237,0.06) 0%, rgba(183,148,244,0.05) 100%);
+      border: 1px solid rgba(99,179,237,0.18);
+      border-radius: 14px;
+      padding: 20px 28px;
+      margin-bottom: 32px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      justify-content: center;
+    }
+
+    .identity-item {
+      text-align: center;
+    }
+
+    .identity-item .label {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .identity-item .value {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--text-primary);
     }
 
     /* ── Hero Promise Card ── */
@@ -523,10 +555,30 @@
       <div class="badge">Privacy First</div>
       <h1>Privacy Policy</h1>
       <p class="subtitle">
-        Expensly is built on a simple promise: your financial data belongs to <em>you</em>, not us.
+        Kake is built on a simple promise: your financial data belongs to <em>you</em>, not us.
       </p>
-      <span class="last-updated">Last updated: July 5, 2026</span>
+      <span class="last-updated">Last updated: July 9, 2026</span>
     </header>
+
+    <!-- App Identity Banner (fixes Google Play rejection) -->
+    <div class="identity-banner">
+      <div class="identity-item">
+        <div class="label">App Name</div>
+        <div class="value">Kake — Auto Expense Tracker</div>
+      </div>
+      <div class="identity-item">
+        <div class="label">Developer / Publisher</div>
+        <div class="value">Venkat Polagani</div>
+      </div>
+      <div class="identity-item">
+        <div class="label">Platform</div>
+        <div class="value">Android (Google Play)</div>
+      </div>
+      <div class="identity-item">
+        <div class="label">Contact</div>
+        <div class="value">kake17@gmail.com</div>
+      </div>
+    </div>
 
     <!-- Hero Promise Pills -->
     <div class="promise-card">
@@ -568,22 +620,22 @@
     <div class="no-sell-banner">
       <div class="big-text">We do not read, sell, or share your data. Period.</div>
       <p>
-        Expensly is a tool that works <em>for you</em>. Your bank transactions, SMS messages, and spending habits are private financial information — we treat them that way.
+        Kake is a tool that works <em>for you</em>. Your bank transactions, SMS messages, and spending habits are private financial information — we treat them that way.
       </p>
     </div>
 
-    <!-- Section 1 — About Expensly -->
+    <!-- Section 1 — About Kake -->
     <section>
       <div class="section-card">
         <div class="section-header">
           <div class="section-num">01</div>
-          <h2>About Expensly</h2>
+          <h2>About Kake</h2>
         </div>
         <p>
-          <strong style="color:var(--text-primary)">Expensly</strong> is a smart, privacy-first personal finance tracker for Android. It automatically parses bank SMS alerts to extract your expenses — amount, merchant, and date — with zero manual entry. Your data is stored locally in an AES-256 encrypted database, with an optional cloud backup secured by your Google account.
+          <strong style="color:var(--text-primary)">Kake — Auto Expense Tracker</strong> is a smart, privacy-first personal finance app for Android, published on Google Play by <strong style="color:var(--text-primary)">Venkat Polagani</strong>. It automatically parses bank SMS alerts to extract your expenses — amount, merchant, and date — with zero manual entry. Your data is stored locally in an AES-256 encrypted database, with an optional cloud backup secured by your Google account.
         </p>
         <p>
-          This Privacy Policy explains what data Expensly accesses, how it is used, and your rights as a user. By installing and using Expensly, you agree to the practices described below.
+          This Privacy Policy explains what data Kake accesses, how it is used, and your rights as a user. By installing and using Kake, you agree to the practices described below.
         </p>
       </div>
     </section>
@@ -593,9 +645,9 @@
       <div class="section-card">
         <div class="section-header">
           <div class="section-num">02</div>
-          <h2>What Expensly Accesses</h2>
+          <h2>What Kake Accesses</h2>
         </div>
-        <p>Expensly requests the following permissions <strong style="color:var(--text-primary)">solely to deliver app features</strong>:</p>
+        <p>Kake requests the following permissions <strong style="color:var(--text-primary)">solely to deliver app features</strong>:</p>
         <table class="data-table">
           <thead>
             <tr>
@@ -638,11 +690,11 @@
           <h2>Your SMS & Financial Data</h2>
         </div>
         <p>
-          This is the most important section. Expensly reads SMS messages <strong style="color:var(--text-primary)">only to detect transaction information</strong> (amount, merchant name, date). Here is exactly what happens:
+          This is the most important section. Kake reads SMS messages <strong style="color:var(--text-primary)">only to detect transaction information</strong> (amount, merchant name, date). Here is exactly what happens:
         </p>
         <ul>
           <li><span class="li-dot green"></span>SMS parsing runs <strong style="color:var(--text-primary)">entirely on your device</strong>. No raw SMS text ever leaves your phone.</li>
-          <li><span class="li-dot green"></span>Only the <em>extracted data</em> (e.g., "₹500 at Swiggy on 15 Jun") is stored in Expensly's local database.</li>
+          <li><span class="li-dot green"></span>Only the <em>extracted data</em> (e.g., "₹500 at Swiggy on 15 Jun") is stored in Kake's local database.</li>
           <li><span class="li-dot green"></span>We do <strong style="color:var(--text-primary)">not</strong> collect, log, or transmit your raw message content to any server.</li>
           <li><span class="li-dot green"></span>We do <strong style="color:var(--text-primary)">not</strong> read personal, non-financial SMS messages.</li>
           <li><span class="li-dot green"></span>All local data is encrypted with AES-256 using a key stored in the Android Keystore.</li>
@@ -658,7 +710,7 @@
           <h2>Optional Cloud Sync</h2>
         </div>
         <p>
-          Cloud sync via Firebase Firestore is <strong style="color:var(--text-primary)">100% optional</strong>. You can use Expensly in fully offline mode with no account required.
+          Cloud sync via Firebase Firestore is <strong style="color:var(--text-primary)">100% optional</strong>. You can use Kake in fully offline mode with no account required.
         </p>
         <ul>
           <li><span class="li-dot"></span>If you sign in with Google, extracted expense records are synced to <strong style="color:var(--text-primary)">your own Firestore document</strong> — scoped to your UID and accessible only by you.</li>
@@ -675,7 +727,7 @@
           <div class="section-num">05</div>
           <h2>What We Do Not Do</h2>
         </div>
-        <p>We want to be crystal clear about what Expensly will <strong style="color:var(--text-primary)">never</strong> do:</p>
+        <p>We want to be crystal clear about what Kake will <strong style="color:var(--text-primary)">never</strong> do:</p>
         <ul>
           <li><span class="li-dot green"></span><strong style="color:var(--text-primary)">We will never sell your data</strong> — not to advertisers, data brokers, or any third party.</li>
           <li><span class="li-dot green"></span><strong style="color:var(--text-primary)">We will never read your SMS content</strong> on our servers — parsing is local only.</li>
@@ -694,14 +746,14 @@
           <h2>Third-Party Services</h2>
         </div>
         <p>
-          Expensly integrates with the following third-party services. Each has its own privacy policy:
+          Kake integrates with the following third-party services. Each has its own privacy policy:
         </p>
         <ul>
           <li><span class="li-dot"></span><strong style="color:var(--text-primary)">Google Firebase (Auth + Firestore)</strong> — used for optional account authentication and encrypted data sync. <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener" style="color: var(--accent-blue);">Firebase Privacy</a></li>
           <li><span class="li-dot"></span><strong style="color:var(--text-primary)">Google Sign-In</strong> — used only if you choose to link your account. Your Google profile (name, email) is stored locally for display. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener" style="color: var(--accent-blue);">Google Privacy</a></li>
         </ul>
         <p style="margin-top: 16px;">
-          No other analytics, crash reporting, or advertising SDKs are included in Expensly.
+          No other analytics, crash reporting, or advertising SDKs are included in Kake.
         </p>
       </div>
     </section>
@@ -741,12 +793,12 @@
         <p style="margin-bottom: 20px;">
           To proceed, please send us an email with the subject line <em>"Account Deletion Request"</em> to initiate the process.
         </p>
-        <a href="mailto:expensly17@gmail.com?subject=Account%20Deletion%20Request" class="deletion-email-btn" id="deletion-email-btn">
+        <a href="mailto:kake17@gmail.com?subject=Account%20Deletion%20Request" class="deletion-email-btn" id="deletion-email-btn">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
             <polyline points="22,6 12,13 2,6"></polyline>
           </svg>
-          Email expensly17@gmail.com
+          Email kake17@gmail.com
         </a>
       </div>
     </div>
@@ -762,7 +814,7 @@
           We may update this Privacy Policy from time to time. When we do, we will update the "Last updated" date at the top of this page and, for significant changes, notify you via an in-app notification. We encourage you to review this policy periodically.
         </p>
         <p>
-          Continued use of Expensly after any changes constitutes your acceptance of the updated policy.
+          Continued use of Kake after any changes constitutes your acceptance of the updated policy.
         </p>
       </div>
     </section>
@@ -771,21 +823,21 @@
     <div class="contact-card">
       <h2>Questions or Concerns?</h2>
       <p>
-        We're happy to answer any questions about how Expensly handles your data. Reach out anytime.
+        We're happy to answer any questions about how Kake handles your data. Reach out anytime.
       </p>
-      <a href="mailto:expensly17@gmail.com" class="contact-link" id="contact-email-btn">
+      <a href="mailto:kake17@gmail.com" class="contact-link" id="contact-email-btn">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
           <polyline points="22,6 12,13 2,6"></polyline>
         </svg>
-        expensly17@gmail.com
+        kake17@gmail.com
       </a>
     </div>
 
     <!-- Footer -->
     <footer>
       <div class="divider" style="margin-bottom: 24px;"></div>
-      <p>© 2026 <strong>Expensly</strong>. All rights reserved.</p>
+      <p>© 2026 <strong>Venkat Polagani</strong> · <strong>Kake — Auto Expense Tracker</strong>. All rights reserved.</p>
       <p style="margin-top: 6px;">Built with ❤️ for people who value privacy.</p>
     </footer>
 
